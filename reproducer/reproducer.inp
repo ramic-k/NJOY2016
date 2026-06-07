@@ -1,0 +1,19 @@
+reconr
+20 21
+'pendf for h-1 (njoy tests/resources/n-001_H_001-ENDF8.0-Beta6.endf)'/
+125 1/
+.005/
+'h-1'/
+0/
+broadr
+20 21 22
+125 1/
+.005/
+296./
+0/
+thermr
+26 22 23
+1 125 16 1 2 0 0 1 222 1/
+296./
+.005 1./
+stop
